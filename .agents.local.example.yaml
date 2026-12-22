@@ -1,0 +1,3 @@
+# Copy this template to .agents.local.yaml before editing.
+# Set home_repo to a quoted absolute folder path or leave it null.
+home_repo: null
